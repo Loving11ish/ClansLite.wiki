@@ -12,7 +12,7 @@ To start, you're going to want to add ClansLite as a dependency or soft dependan
     	<dependency>
 	    <groupId>com.github.Loving11ish</groupId>
 	    <artifactId>ClansLite</artifactId>
-	    <version>{VERSION-LISTED-ON-API-PAGE}</version>
+	    <version>{VERSION-TOP-OF-CLANSLITE-API-INTEGRATION-PAGE}</version>
 	</dependency>
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
