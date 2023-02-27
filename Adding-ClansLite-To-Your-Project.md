@@ -26,7 +26,7 @@ To start, you're going to want to add ClansLite as a dependency or soft dependan
 	}
 
 	dependencies {
-	        implementation 'com.github.Loving11ish:ClansLite:v1.3.4'
+	        implementation 'com.github.Loving11ish:ClansLite:{VERSION-TOP-OF-CLANSLITE-API-INTEGRATION-PAGE}'
 	}
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
